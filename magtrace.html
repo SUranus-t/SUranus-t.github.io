@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>磁序 · 地磁数据复核工作台 | 王天硕</title>
+<link rel="stylesheet" href="magtrace.css">
+<link rel="stylesheet" href="magtrace-layout.css">
+<script defer src="magtrace.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="#work"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#87efd0"/><path d="M4 19H9L12 12L16 26L21 8L24 22L27 16L29 19H32" fill="none" stroke="#0a312e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"/></svg>磁序 <small>MAGTRACE</small></a>
+  <nav><a href="#work">复核工作台</a><a href="#case">设计案例</a></nav>
+  <a href="index.html#projects" class="back">返回作品集 ↗</a>
+</div></header>
+<main class="wrap" id="work">
+  <div class="heading"><div><div class="kicker">磁通门磁力仪　/　秒级观测</div><h1>地磁数据复核</h1></div><div class="actions"><button id="history">操作记录</button><button class="primary" id="export">导出数据 ↓</button></div></div>
+  <div class="note"><b>交互原型</b> 使用合成数据与预设检测、重建结果，未连接数据中心。可直接复核示例，或选择其他台站和时段发起检测。</div>
+  <form class="filters panel" id="task">
+    <label>观测台站<select id="station"><option value="0">北岭台 · ST01</option><option value="1">河谷台 · ST02</option><option value="2">海岸台 · ST03</option></select></label>
+    <label>观测日期<select id="date"><option>2026-06-18</option><option>2026-06-19</option><option>2026-06-20</option></select></label>
+    <label>时段（北京时间）<select id="period"><option value="8">08:00 – 08:02</option><option value="12">12:00 – 12:02</option><option value="18">18:00 – 18:02</option></select></label>
+    <label>观测分量<select id="axis"><option>X</option><option>Y</option><option>Z</option></select></label>
+    <button class="primary" id="run">发起检测</button>
+  </form>
+  <p id="notice" role="status"></p>
+  <div class="grid">
+    <section class="panel plotpanel">
+      <div class="row"><h2>观测波形</h2><div class="segments" aria-label="数据版本" role="group"><button data-view="raw">原始</button><button data-view="l1">L1 规则</button><button data-view="l2">L2 模型</button></div></div>
+      <p id="context"></p>
+      <div id="plot" aria-label="观测曲线，点击曲线查看数值"></div>
+      <div class="legend"><span>原始观测</span><span id="layerKey">当前版本</span><span id="bandKey">待复核区间</span><small>相对幅值 · 示意</small></div>
+      <div class="probe"><output id="reading"></output><input type="range" id="pointer" min="0" max="119" value="45" aria-label="查看时间点"></div>
+      <p id="explain"></p>
+    </section>
+    <section class="panel inspector" id="inspector">
+      <div class="row"><h2>事件复核</h2><span id="position"></span></div>
+      <div id="detail"></div>
+      <div class="decisions"><button id="keep">保留原值</button><button id="fix" class="primary">重建此段</button></div>
+      <div class="row pager"><button id="undo">撤销复核</button><button id="next">下一事件 →</button></div>
+    </section>
+  </div>
+  <section class="panel list"><div class="row"><h2>异常事件 <span id="total"></span></h2><label class="filtercheck"><input type="checkbox" id="pending">仅看待复核</label></div>
+    <p id="counts"></p><div id="eventRows"></div>
+  </section>
+  <footer>磁序 · 个人作品原型　/　复核记录仅在当前页面保留 <a href="#case">查看设计思路 →</a></footer>
+</main>
+<article class="wrap" id="case" hidden>
+  <div class="cover">
+    <div class="kicker">子午工程　/　数据质量监控与智能处理</div>
+    <h1>自动检测之后，<br>谁来决定是否重建？</h1>
+    <p>我从地磁数据的使用者出发，把检查异常和修改数据分成两步，让科研人员能看到哪些记录有问题，也能决定保留哪一版。</p>
+    <a class="cta" href="#work">体验复核工作台 →</a>
+    <svg viewBox="0 0 420 200" aria-hidden="true"><defs><pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b8f7e9" opacity=".17"/></pattern></defs><rect width="420" height="200" fill="url(#mesh)"/><rect x="146" y="12" width="46" height="166" fill="#e7b571" opacity=".13"/><path d="M0 120Q16 101 30 109T60 118T90 112T120 121L145 116L166 21L191 118L204 113Q220 105 246 116T300 89T360 110T420 102" fill="none" stroke="#ffad73" stroke-width="2.2" stroke-dasharray="5 5"/><path d="M0 120Q16 101 30 109T60 118T90 112T120 121Q145 119 166 112T191 118L204 113Q220 105 246 116T300 89T360 110T420 102" fill="none" stroke="#80efcf" stroke-width="3"/><circle cx="166" cy="21" r="5" fill="#ffad73"/><circle cx="166" cy="112" r="5" fill="#80efcf"/></svg>
+  </div>
+  <div class="facts"><div><small>我的工作</small>发现并反馈问题、细化方案、训练与评测模型</div><div><small>合作方式</small>导师把握方向，数据中心提供专业建议</div><div><small>作品范围</small>模型实验已完成；网页为交互原型</div></div>
+  <section><h2>01　从一组异常的统计结果开始</h2><p>分析太阳风与地磁响应时，我发现统计结果不合理。回看波形，部分观测异常已经影响了分析样本。我把问题反馈给课题组，随后参与制定自动质检方案。</p>
+    <div class="pair"><div><h3>逐张看波形，难以覆盖</h3><p>按每秒采样一次计算，单个台站一天就有 86,400 个时间点。我希望先自动找出可疑片段，再让使用者集中复核。</p></div><div><h3>固定阈值，难以通用</h3><p>我尝试编写规则筛选数据。不同台站的观测环境不同，同一套阈值很难兼顾。于是我保留明确的缺测规则，另用模型识别复杂异常。</p></div></div>
+  </section>
+  <section><h2>02　先缩小范围，再拆分任务</h2><p>在时序、图像等多种数据中，我优先选择使用范围广、代表性强的磁通门磁力仪时序数据。参考相关论文后，我最初考虑用一个自监督模型同时完成检测和重建。</p>
+    <div class="decision"><b>改变方案的关键反馈</b><p>原始数据中异常较多、形态复杂，直接生成一条连续曲线，很难判断哪些改动可信。向数据中心汇报后，我根据反馈将检测与重建拆成两个独立模型，分别验证“找得准不准”和“补得好不好”。</p></div>
+  </section>
+  <section><h2>03　把选择权留给使用者</h2><p>一处尖峰可能是仪器异常，也可能值得进一步研究。在这版交互原型里，研究人员选择台站和时段发起检测，按事件对照波形，决定保留原值还是重建。查看建议不会直接改写记录。</p>
+    <div class="levels"><div><b>原始观测</b><p>保留原始数值，便于核对。</p></div><div><b>L1 · 规则处理</b><p>标记缺测与无效值，保留其余观测。</p></div><div><b>L2 · 模型与复核</b><p>定位可疑片段，记录复核决定和替换位置。</p></div></div>
+    <a href="#work" class="inline">试一试：对照尖峰，选择保留或重建 →</a>
+  </section>
+  <section><h2>04　用不同的测试回答三个问题</h2><p>我按异常类型和台站复查误报、漏报，增加困难正常样本测试；针对部分台站重建修正幅度过大的问题，加入残差幅度约束，重新训练并与基线对照。</p>
+    <div class="levels metrics"><div><b>95.15%</b>异常类 F1<p>5,294 个高置信伪标签测试窗口。</p></div><div><b>0.60%</b>困难正常候选窗口误报率<p>994 个候选窗口中误报 6 个。</p></div><div><b>25%–27%</b>重建误差降幅<p>标准化宏平均 RMSE 相对距离加权插值基线的降幅；3 个随机种子，每次 8,000 个测试样本。</p></div></div>
+    <p class="caption">这些指标来自离线模型实验。工作台使用合成数据演示交互，未接入实际模型或数据中心。</p>
+  </section>
+  <section><h2>05　下一步，验证复核是否更容易</h2><p>我会邀请科研人员用原有方式和工作台分别复核相同难度的片段，比较复核用时、漏掉的异常和误改的正常数据。后续也希望在相同测试集上比较预训练时序模型与现有方案，判断是否值得引入微调。</p><a href="#work" class="cta">打开交互原型 →</a></section>
+</article>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="row"><h2 id="modalTitle"></h2><button id="close" aria-label="关闭">×</button></div><div id="modalContent"></div></dialog>
+</body></html>

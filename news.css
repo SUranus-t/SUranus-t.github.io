@@ -1,0 +1,46 @@
+:root{--accent:#d4c3ff;--edge:#313142}
+body{background:radial-gradient(ellipse 52% 400px at 79% 16%,#57418f2b,transparent),#0c1019;min-height:100vh}
+.opening{display:grid;grid-template-columns:1.24fr 1fr;gap:6%;align-items:center;padding:52px 0 46px}
+.opening h1{font-size:clamp(36px,4vw,54px)}
+.overline,.opening h1 span{color:var(--accent)}
+.diagram{display:flex;align-items:center;justify-content:space-evenly;gap:6px;background:radial-gradient(ellipse at 50% 120%,#735db144,transparent 75%),radial-gradient(#d8d6ff18 1px,transparent 1.5px) 0 0/16px 16px,#151827;border:1px solid #383849;border-radius:17px;padding:51px 14px;color:var(--accent)}
+.diagram div{display:grid;justify-items:center;gap:14px;color:#ede6ff;font-size:14px}
+.diagram svg{stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;width:65px;height:65px;background:#2d2a45;border:1px solid #504a73;border-radius:16px;padding:14px;box-shadow:0 8px 20px #0002}
+.diagram span{margin-bottom:36px;font-size:22px;color:#9485bd}
+#preview{border-top:1px solid var(--edge);padding:31px 0 44px;scroll-margin-top:14px}
+.section-title{align-items:center}.section-title h2{margin:0;font-size:27px}.description{margin-top:10px;font-size:14px}
+.switch{display:flex;padding:4px;border-radius:10px;background:#1c2030;gap:2px}
+.switch button{border-radius:7px;color:#bbbfce;padding:6px 15px;font-size:14px}
+.switch button[aria-pressed=true]{color:#231c3a;background:var(--accent);font-weight:600}
+.desk{display:grid;grid-template-columns:35fr 65fr;gap:20px;align-items:start;margin-top:24px}
+#stories{display:grid;gap:10px}
+#stories button{display:flex;align-items:center;gap:17px;border:1px solid var(--edge);border-radius:12px;background:#141924;text-align:left;padding:23px 18px;line-height:1.5;color:#e2e4ec}
+#stories span{font:italic 23px Georgia,serif;color:#848399}
+#stories small{font-size:12px;color:#a1abbd}
+#stories b{display:block;font-weight:500;font-size:15px;margin-top:5px}
+#stories button:hover{border-color:#7f769a}
+#stories button[aria-pressed=true]{border-color:#9781c7;background:linear-gradient(110deg,#312b49,#1d2033)}
+#stories button[aria-pressed=true] span,#stories button[aria-pressed=true] small{color:var(--accent)}
+#sheet{position:relative;min-width:0;color:#1e2036;background:#f6f5fb;border-radius:13px;padding:22px 30px;box-shadow:0 14px 45px #0002}
+#sheet :focus-visible{outline-color:#755799}.mast,.bottom{display:flex;align-items:center;justify-content:space-between;gap:9px}
+.mast{padding-bottom:12px;border-bottom:1px solid #d6d5e6;color:#64558b;font-size:12px;letter-spacing:1px}
+.mast b{font:700 18px Georgia,serif;letter-spacing:1.6px}
+#sheet h3{font-size:clamp(19px,2vw,24px);margin:15px 0 2px;line-height:1.42}
+.source{color:#686778;font-size:13px}
+.summary,.material{margin:15px 0;line-height:1.8}
+#sheet strong{font-size:13px;color:#6d509b;display:block;margin-bottom:3px}
+.material{font-size:14px;color:#57566a}.guard{font-size:13px;padding:10px 14px;border-left:3px solid #8870b7;background:#ece9f6;color:#484165}
+.bottom{border-top:1px solid #d6d5e6;padding-top:14px;margin-top:17px;font-size:14px}
+.bottom a{color:#634799;font-weight:600}.bottom a:hover{text-decoration:underline}
+#copy{background:#322651;color:white;padding:7px 17px;border-radius:7px}#copy:hover{background:#50447a}
+#copy-status:not(:empty){margin-top:14px;color:var(--accent);text-align:right;font-size:14px}
+#copy-status textarea{min-height:175px}
+@media(max-width:880px){.desk{grid-template-columns:37fr 63fr;gap:12px}#stories button{gap:12px;padding:16px 12px}#sheet{padding:20px}.opening{gap:4%}.diagram svg{width:54px;height:54px;padding:10px}}
+@media(max-width:735px){
+  .opening,.desk{grid-template-columns:1fr;gap:18px}.opening{padding:30px 0}.opening h1{font-size:clamp(29px,8vw,38px);margin:12px 0 14px}
+  .diagram{padding:20px 8px}.diagram div{font-size:13px;gap:8px}.diagram span{font-size:18px;margin-bottom:28px}
+  .section-title{display:flex;gap:8px}.section-title h2{font-size:20px}.switch button{font-size:12px;padding:6px 9px}
+  #preview{padding:24px 0 30px}.description{font-size:13px}.desk{margin-top:15px}
+  #stories{gap:7px}#stories button{padding:10px 12px;gap:13px}#stories b{font-size:14px;margin:2px 0 0}#stories small{font-size:11px}#stories span{font-size:18px}
+  #sheet{padding:18px}.summary{font-size:14px}.mast b{font-size:16px}.bottom{font-size:13px}
+}

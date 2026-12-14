@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>产品经理知识库 · 个人助手 | 王天硕</title>
+  <link rel="stylesheet" href="assistant.css"><script defer src="assistant.js"></script>
+</head>
+<body>
+  <header><a class="identity" href="index.html#explore"><b>W.</b> 王天硕 <span>/ AI 应用实践</span></a><a href="index.html#explore">← 返回作品集</a></header>
+  <main>
+    <section class="intro">
+      <div><p class="overline">DIFY　 /　 AGENT　 /　 RAG</p><h1>让个人助手读懂<br>我的产品笔记<span>。</span></h1>
+        <p class="lead">学到一个产品方法后，我想知道它在自己的项目里怎么用。我参考 GitHub 开源项目，用 Dify 搭建个人助手，新增产品经理知识库，接入检索和回答流程，并做了问答测试。</p>
+        <div class="links"><a class="primary" href="https://udify.app/chat/Nlipw62JL6BFAfRg" target="_blank" rel="noopener noreferrer">打开个人助手 ↗</a><a href="#try">先挑一个问题 ↓</a></div>
+      </div>
+      <figure aria-label="产品经理知识库检索流程示意">
+        <figcaption>工作原理示意 <span>RAG</span></figcaption>
+        <div class="flow"><b>01</b><div><h2>带着场景提问</h2><p>描述目标、限制和待决策的问题。</p></div></div>
+        <div class="flow active"><b>02</b><div><h2>检索产品经理知识库</h2><p>找到与提问相关的学习资料。</p></div><em>我的扩展</em></div>
+        <div class="flow"><b>03</b><div><h2>结合资料回答</h2><p>把检索到的内容和问题一起交给模型。</p></div></div>
+      </figure>
+    </section>
+    <section id="try">
+      <div class="section-title"><div><p class="overline">TRY THE ASSISTANT</p><h2>用一个真实项目，试三种问法</h2></div><a href="magtrace.html#case">了解地磁项目 ↗</a></div>
+      <p class="description">以下问题根据我的地磁项目编写。复制问题后，在 Dify 对话框中粘贴并发送，再对照检查要点看回答是否有用。</p>
+      <div class="workspace">
+        <div class="tabs" role="group" aria-label="选择试用场景"><button aria-pressed="true">需求优先级</button><button aria-pressed="false">复核流程</button><button aria-pressed="false">效果验证</button></div>
+        <div class="columns">
+          <div class="ask"><label for="question">试用问题 <small>可编辑</small></label><textarea id="question" rows="6"></textarea>
+            <div class="links"><button class="primary" id="copy">复制问题</button><a href="https://udify.app/chat/Nlipw62JL6BFAfRg" target="_blank" rel="noopener noreferrer">去 Dify 提问 ↗</a><button id="reset">还原示例</button></div>
+            <p id="feedback" role="status"></p>
+          </div>
+          <aside><h3>拿到回答后，看看这三点</h3><ul id="criteria"></ul><p>这些是试用时的检查要点，不是助手的回答或评测成绩。</p></aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><span>王天硕　/　个人应用实践</span><a href="index.html#explore">返回作品集 ↑</a></footer>
+</body></html>

@@ -1,1 +1,134 @@
-<!doctype html> <html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080c13"><meta name="description" content="王天硕的个人作品集：AI产品方案、Agent与RAG实践，以及Python多源数据分析。北京理工大学2028届硕士。"><title>王天硕 · AI与数据作品集</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23080c13'/%3E%3Cpath d='M8 11l6 18 6-13 6 13 6-18' stroke='%239eecc6' fill='none' stroke-width='3'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="demo.css"><script defer src="app.js"></script><script defer src="demo-bundle.js"></script></head> <body> <a class="skip" href="#projects">跳转至项目</a> <header class="nav"><a class="brand" href="#home" aria-label="王天硕 首页"><span class="monogram">W.</span><span>王天硕<span class="brand-sub">TIANSHUO WANG</span></span></a><nav aria-label="主导航"><a href="#projects">项目</a><a href="#explore">AI探索</a><a href="#about">关于</a></nav><a class="nav-contact" href="#contact">与我联系<span class="contact-light"></span></a></header> <main> <section class="hero" id="home"> <div class="hero-copy"><div class="eyebrow"><span class="line"></span>AI PRODUCT · DATA · EXPLORATION</div><h1>从复杂问题，<br>走向<span class="gradient-text">清晰方案。</span></h1><p class="hero-desc">你好，我是王天硕。<br>一名在<span>深度学习与空间物理</span>交叉领域探索的<br class="desktop-break">2028届硕士，正在寻找AI产品实习机会。</p><div class="hero-actions"><a class="button primary" href="#projects">探索我的项目</a><a class="button secondary" href="resume.pdf" download="王天硕_简历.pdf">下载简历 PDF <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a></div><div class="hero-meta"><span>北京理工大学 · 硕士在读</span><span>每周4–5天 / 6个月以上</span></div></div> <div class="scene" aria-label="可拖动旋转的三维轨道球体"><div class="scene-glow"></div><canvas id="orb" aria-label="三维粒子球与轨道动画">深度学习与空间物理的交叉探索</canvas><span class="orbit-label label-a">AI × SPACE</span><span class="orbit-label label-b"><i></i>让想法成为可验证的方案</span><span class="scene-caption">拖动探索 · DRAG TO EXPLORE</span><button class="motion-button" id="motion" aria-label="暂停动画" title="暂停动画"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 3h3v10H4zm5 0h3v10H9z"/></svg></button></div> </section> <div class="capability-strip"><span>交叉研究背景</span><span>需求沟通与方案设计</span><span>Agent与RAG实践</span><span>Python多源数据分析</span></div> <section class="section" id="projects"><div class="section-top"><div><p class="eyebrow">SELECTED WORK</p><h2>把思考，放进真实问题。</h2></div><p class="section-note">从科研场景出发<br>连接使用需求、设计与验证</p></div> <button class="featured project-trigger" data-project="geomagnetic"><div class="featured-copy"><div class="tags"><span>核心项目</span><span>方案设计 · 模型验证</span></div><h3>子午工程<br>数据质量监控与智能处理</h3><p>面对复杂的地磁异常数据，理解科研人员如何使用和复核结果，将检测与重建需求细化为分级数据与处理流程。</p><div class="project-foot"><span>查看设计取舍与验证结果</span><span class="plus">+</span></div></div><div class="signal-preview" aria-hidden="true"><div class="signal-top"><span>GEOMAGNETIC OBSERVATION</span><span>质量检测 · 数据重建</span></div><div class="wave-grid"><svg viewBox="0 0 600 180" preserveAspectRatio="none"><path class="raw-wave" d="M0 90L14 88 22 94 30 82 38 99 47 85 56 94 65 88 74 90 82 72 90 98 99 85 108 94 115 87 126 91 134 89 144 96 152 75 160 92 170 88 180 94 189 90 198 22 205 145 212 88 223 96 234 89 246 95 258 85 268 94 279 90 289 75 297 101 309 90 320 94 332 87 344 93 356 90 367 94 378 30 385 143 393 85 406 98 419 88 431 92 442 80 454 99 466 89 478 95 490 87 502 92 514 83 526 98 539 89 551 94 564 85 575 91 588 87 600 90"/><path class="clean-wave" d="M0 91 Q20 83 40 92T80 90T120 93T160 89T200 92T240 89T280 91T320 94T360 90T400 92T440 88T480 92T520 90T560 92T600 89"/><rect x="188" y="10" width="35" height="155" rx="6"/><rect x="367" y="10" width="35" height="155" rx="6"/></svg></div><div class="legend"><span class="legend-raw">原始观测示意</span><span class="legend-clean">处理结果示意</span><span>示意数据</span></div><div class="levels"><div><span>L1</span><p>规则初步处理</p></div><div><span>L2</span><p>模型处理</p></div><div><span>复核</span><p>保留选择与追溯</p></div></div></div></button> <section class="data-demo" id="data-demo" aria-label="地磁数据分级交互演示"> <div class="demo-heading"><div><p class="eyebrow">INTERACTIVE EXPLORATION</p><h3>同一份数据，保留不同选择。</h3></div><span class="demo-badge">产品方案演示</span></div> <p class="demo-intro">切换处理层级，对照原始记录，查看异常原因，并下载所需版本。</p> <div class="demo-controls"><div class="demo-stages" role="group" aria-label="选择数据处理层级"><button type="button" data-stage="raw" aria-pressed="true" class="active">原始数据</button><button type="button" data-stage="l1" aria-pressed="false">L1 · 规则处理</button><button type="button" data-stage="l2" aria-pressed="false">L2 · 模型处理</button></div><button type="button" id="demo-export">下载当前层级CSV</button></div> <p id="demo-stage-description" class="demo-stage-description" aria-live="polite"></p> <div class="demo-toolbar"><label class="rebuild-control disabled"><input type="checkbox" id="demo-rebuild" disabled>叠加重建示意（L2）</label><div class="demo-legend"><span>原始观测</span><span>当前处理结果</span></div></div> <div class="demo-chart"><svg viewBox="0 0 900 280" role="img" aria-label="原始观测与当前处理结果对照；可用下方滑块选择时间点"></svg></div> <div class="demo-slider"><label for="demo-point">选择时间点</label><input id="demo-point" type="range" min="0" max="119" value="45" aria-label="选择120个示例时间点中的一个"><span id="demo-time"></span></div> <div class="demo-summary" aria-live="polite"><span>当前：<strong id="demo-current-stage"></strong></span><span>标记点：<strong id="demo-count"></strong> / 120</span><span>替换点：<strong id="demo-replaced"></strong></span></div> <div class="demo-bottom"><div class="demo-inspector"><h4>所选时间点</h4><dl><div><dt>原始值</dt><dd id="demo-raw-value"></dd></div><div><dt>当前值</dt><dd id="demo-output-value"></dd></div><div><dt>质量标记</dt><dd id="demo-label"></dd></div></dl><p id="demo-reason"></p></div><div class="demo-event-list"><h4>异常事件 <span>点击定位到时间点</span></h4><div id="demo-events"></div></div></div> <p class="demo-disclaimer">本演示使用合成数据，异常标签与重建值为预设示例，不是模型在线推理结果。幅值为示意量；原始无效标记99999仅在图表上界显示，原值保留在明细与下载文件中。</p> </section> <div class="research-row"><span class="research-label">研究与分析</span><div><h3>太阳风—地磁统计研究</h3><p>Python · 多源时序对齐 · 多尺度关联与时滞分析</p></div><div><h3>SMILE极光数据分析</h3><p>Python · 图像与地磁数据联合分析 · 统计可视化</p></div></div> </section> <section class="section" id="explore"><div class="section-top"><div><p class="eyebrow">LEARNING BY BUILDING</p><h2>主动探索，也动手验证。</h2></div><p class="section-note">基于开源项目的应用实践<br>把理论变成可以使用的功能</p></div><div class="explore-grid"><button class="explore-card project-trigger tilt" data-project="agent"><div class="card-visual agent-visual" aria-hidden="true"><div class="node node-question">产品知识提问</div><div class="node-links"></div><div class="node node-rag">RAG<span>检索产品经理知识库</span></div><div class="node node-answer">结合资料回答</div><span class="visual-corner">KNOWLEDGE → ANSWER</span></div><div class="card-body"><span class="small-tag">DIFY · AGENT · RAG</span><h3>个人助手与知识库扩展</h3><p>在开源助手基础上，新增产品经理知识库，接入检索与回答流程，并进行问答测试。</p><span class="card-link">查看我的角色与实践<span class="plus">+</span></span></div></button><button class="explore-card project-trigger tilt" data-project="news"><div class="card-visual news-visual" aria-hidden="true"><div class="news-paper"><span>AI DAILY</span><div class="paper-line"></div><div class="paper-line short"></div><div class="news-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="paper-line"></div><div class="paper-line short"></div></div><span class="news-badge">信息获取 / 要点整理</span></div><div class="card-body"><span class="small-tag">COZE · WORKFLOW</span><h3>AI新闻要点工作流</h3><p>围绕AI资讯获取与要点整理场景，配置工作流节点，实践可视化流程编排。</p><span class="card-link">查看工作流实践<span class="plus">+</span></span></div></button></div></section> <section class="section about-section" id="about"><div class="portrait-wrap"><img src="image1.jpg" alt="王天硕个人照片" loading="lazy"><div class="portrait-name">王天硕 <span>TIANSHUO WANG</span></div></div><div class="about-copy"><p class="eyebrow">A CURIOUS MIND</p><h2>在交叉领域学习，<br>在实践中找到答案。</h2><p>我具有电子信息、深度学习与空间物理交叉研究背景，习惯通过资料调研、数据分析和实验验证理解新问题。希望将这些经验带入AI产品工作，连接技术能力与具体使用场景。</p><div class="education"><div><strong>北京理工大学</strong><span>新一代电子信息技术 · 硕士</span><small>2025.09 — 2028.06</small></div><div><strong>中国地质大学（北京）</strong><span>电子信息工程 · 本科</span><small>2021.09 — 2025.06</small></div></div><div class="skill-cloud"><span>LLM基础</span><span>Prompt工程</span><span>Agent / RAG</span><span>Python / SQL基础</span><span>Visio / XMind / 墨刀</span><span>Codex / Cursor / DeepSeek</span></div></div></section> <section class="contact-section" id="contact"><p class="eyebrow">LET’S CONNECT</p><h2>期待下一次，<br><span>一起把想法变成实践。</span></h2><p>AI产品实习 · 每周4–5天 · 可持续6个月以上</p><div class="contact-links"><div class="contact-item"><span class="contact-value">xiuyuants@163.com</span><button id="copy-email" type="button" data-copy="xiuyuants@163.com" data-label="邮箱">复制邮箱</button></div><div class="contact-item"><span class="contact-value">13361385471</span><button id="copy-phone" type="button" data-copy="13361385471" data-label="手机号">复制手机号</button></div></div><p id="copy-status" role="status" aria-live="polite"></p></section> </main><footer><span>© <span id="year">2026</span> 王天硕</span><span>持续学习，持续迭代。</span><a href="#home">回到顶部</a></footer> <dialog id="project-dialog"><button class="dialog-close" aria-label="关闭项目详情">×</button><div id="dialog-content"></div></dialog> </body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080c13"><meta name="description" content="王天硕的个人作品集：AI产品方案、Agent与RAG实践，以及Python多源数据分析。北京理工大学2028届硕士。"><title>王天硕 · AI与数据作品集</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23080c13'/%3E%3Cpath d='M8 11l6 18 6-13 6 13 6-18' stroke='%239eecc6' fill='none' stroke-width='3'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="demo.css"><script defer src="app.js"></script><script defer src="demo-bundle.js"></script></head>
+<body>
+<a class="skip" href="#projects">跳转至项目</a>
+<header class="nav"><a class="brand" href="#home" aria-label="王天硕 首页"><span class="monogram">W.</span><span>王天硕<span class="brand-sub">TIANSHUO WANG</span></span></a><nav aria-label="主导航"><a href="#projects">项目</a><a href="#explore">AI 探索</a><a href="#behind">建站复盘</a><a href="#about">关于</a></nav><a class="nav-contact" href="#contact">与我联系<span class="contact-light"></span></a></header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="line"></span>王天硕 <span class="hero-slash">/</span> AI 产品经理实习</div>
+    <h1>从逐张看波形，<br>到设计<span class="gradient-text">复核工作台</span></h1>
+    <p class="hero-bio">北京理工大学 2028 届硕士 · 深度学习 × 空间物理</p>
+    <p class="hero-desc">做地磁研究时，逐张检查波形太慢，一套规则又难以适配不同台站。我分别训练了检测与重建模型，再把复核流程做成原型，让研究者决定哪些片段保留原值。</p>
+    <div class="hero-actions">
+      <a class="button primary" href="magtrace.html">体验工作台原型 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      <a class="button secondary" href="resume.pdf" download="王天硕_简历.pdf">下载简历 PDF <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a>
+    </div>
+    <div class="hero-meta"><span class="contact-light"></span>每周可到岗 4–5 天 <span>·</span> 可连续实习 6 个月以上</div>
+  </div>
+  <div class="scene" aria-label="可旋转的三维轨道球体">
+    <div class="scene-glow"></div>
+    <canvas id="orb" aria-label="三维粒子球与轨道动画">深度学习与空间物理的交叉探索</canvas>
+    <a class="trace-preview" href="#data-demo" aria-label="查看原始观测与重建波形的分级演示">
+      <span>地磁波形示意 <b aria-hidden="true">↘</b></span>
+      <svg viewBox="0 0 182 52" fill="none" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+        <path d="M0 12h182M0 26h182M0 40h182" stroke="#b8d5dd" stroke-opacity=".08"/>
+        <rect x="74" y="0" width="35" height="52" rx="3" fill="#ffbc8017"/>
+        <path d="M1 30l7-2 6 3 6-5 6 4 8-3 6 2 7-6 6 2 5-2 6 4 7-2 5 3 6-8 6-17 6 45 6-23 6 4 5-4 8 2 7-4 7 2 8-4 6 2 7 5 7-2 9 4 10-2" stroke="#ffb078"/>
+        <path d="M1 30Q16 30 34 27T56 24T75 27Q85 29 92 26T107 27T129 24T148 24T164 28T181 28" stroke="#a6f0cc"/>
+      </svg>
+      <small>原始观测 <i></i> 重建结果</small>
+    </a>
+    <span class="scene-caption">拖动旋转 · DRAG TO ROTATE</span>
+    <button class="motion-button" id="motion" aria-label="暂停动画" title="暂停动画"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 3h3v10H4zm5 0h3v10H9z"/></svg></button>
+  </div>
+</section>
+<nav class="work-index" aria-label="作品直达">
+  <a href="magtrace.html#case">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 17h6l3-9 5 17 4-21 4 15 2-5 2 3h2"/></svg>
+    <span>磁序 · 地磁复核工作台<small>为什么先检测，再重建？</small></span>
+  </a>
+  <a href="assistant.html#try">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4H8a4 4 0 0 0-4 4v11a4 4 0 0 0 4 4h1v5l7-5h8a4 4 0 0 0 4-4v-4M10 13h5m-5 4h10M24 2q0 6-6 6 6 0 6 6 0-6 6-6-6 0-6-6Z"/></svg>
+    <span>产品知识助手<small>用三个问题检验知识库问答</small></span>
+  </a>
+  <a href="news.html#preview">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 5h18v19a3 3 0 0 0 6 0V11h-6M5 5v19a3 3 0 0 0 3 3h18M10 11h8m-8 5h8m-8 5h4"/></svg>
+    <span>AI 新闻推送工作流<small>查看 Coze 简报样例</small></span>
+  </a>
+</nav>
+<section class="section" id="projects"><div class="section-top"><div><p class="eyebrow">SELECTED WORK</p><h2>发现异常后，谁来决定怎么改？</h2></div><p class="section-note">我的工作<br>需求分析、流程设计与模型评测</p></div>
+<button class="featured project-trigger" data-project="geomagnetic"><div class="featured-copy"><div class="tags"><span>核心项目</span><span>方案设计 · 模型验证</span></div><h3>子午工程<br>数据质量监控与智能处理</h3><p>面对复杂的地磁异常数据，理解科研人员如何使用和复核结果，将检测与重建需求细化为分级数据与处理流程。</p><div class="project-foot"><span>查看设计取舍与验证结果</span><span class="plus">+</span></div></div><div class="signal-preview" aria-hidden="true"><div class="signal-top"><span>GEOMAGNETIC OBSERVATION</span><span>质量检测 · 数据重建</span></div><div class="wave-grid"><svg viewBox="0 0 600 180" preserveAspectRatio="none"><path class="raw-wave" d="M0 90L14 88 22 94 30 82 38 99 47 85 56 94 65 88 74 90 82 72 90 98 99 85 108 94 115 87 126 91 134 89 144 96 152 75 160 92 170 88 180 94 189 90 198 22 205 145 212 88 223 96 234 89 246 95 258 85 268 94 279 90 289 75 297 101 309 90 320 94 332 87 344 93 356 90 367 94 378 30 385 143 393 85 406 98 419 88 431 92 442 80 454 99 466 89 478 95 490 87 502 92 514 83 526 98 539 89 551 94 564 85 575 91 588 87 600 90"/><path class="clean-wave" d="M0 91 Q20 83 40 92T80 90T120 93T160 89T200 92T240 89T280 91T320 94T360 90T400 92T440 88T480 92T520 90T560 92T600 89"/><rect x="188" y="10" width="35" height="155" rx="6"/><rect x="367" y="10" width="35" height="155" rx="6"/></svg></div><div class="legend"><span class="legend-raw">原始观测示意</span><span class="legend-clean">处理结果示意</span><span>示意数据</span></div><div class="levels"><div><span>L1</span><p>规则初步处理</p></div><div><span>L2</span><p>模型处理</p></div><div><span>复核</span><p>保留选择与追溯</p></div></div></div></button>
+<div class="mag-entry" style="display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 28px"><a class="button primary" href="magtrace.html">体验地磁复核工作台 ↗</a><a class="button secondary" href="magtrace.html#case">查看产品设计案例 →</a></div>
+<section class="data-demo" id="data-demo" aria-label="地磁数据分级交互演示">
+ <div class="demo-heading"><div><p class="eyebrow">INTERACTIVE EXPLORATION</p><h3>同一份数据，保留不同选择。</h3></div><span class="demo-badge">产品方案演示</span></div>
+ <p class="demo-intro">切换处理层级，对照原始记录，查看异常原因，并下载所需版本。</p>
+ <div class="demo-controls"><div class="demo-stages" role="group" aria-label="选择数据处理层级"><button type="button" data-stage="raw" aria-pressed="true" class="active">原始数据</button><button type="button" data-stage="l1" aria-pressed="false">L1 · 规则处理</button><button type="button" data-stage="l2" aria-pressed="false">L2 · 模型处理</button></div><button type="button" id="demo-export">下载当前层级CSV</button></div>
+ <p id="demo-stage-description" class="demo-stage-description" aria-live="polite"></p>
+ <div class="demo-toolbar"><label class="rebuild-control disabled"><input type="checkbox" id="demo-rebuild" disabled>叠加重建示意（L2）</label><div class="demo-legend"><span>原始观测</span><span>当前处理结果</span></div></div>
+ <div class="demo-chart"><svg viewBox="0 0 900 280" role="img" aria-label="原始观测与当前处理结果对照；可用下方滑块选择时间点"></svg></div>
+ <div class="demo-slider"><label for="demo-point">选择时间点</label><input id="demo-point" type="range" min="0" max="119" value="45" aria-label="选择120个示例时间点中的一个"><span id="demo-time"></span></div>
+ <div class="demo-summary" aria-live="polite"><span>当前：<strong id="demo-current-stage"></strong></span><span>标记点：<strong id="demo-count"></strong> / 120</span><span>替换点：<strong id="demo-replaced"></strong></span></div>
+ <div class="demo-bottom"><div class="demo-inspector"><h4>所选时间点</h4><dl><div><dt>原始值</dt><dd id="demo-raw-value"></dd></div><div><dt>当前值</dt><dd id="demo-output-value"></dd></div><div><dt>质量标记</dt><dd id="demo-label"></dd></div></dl><p id="demo-reason"></p></div><div class="demo-event-list"><h4>异常事件 <span>点击定位到时间点</span></h4><div id="demo-events"></div></div></div>
+ <p class="demo-disclaimer">本演示使用合成数据，异常标签与重建值为预设示例，不是模型在线推理结果。幅值为示意量；原始无效标记99999仅在图表上界显示，原值保留在明细与下载文件中。</p>
+</section>
+
+<div class="research-row"><span class="research-label">研究与分析</span><div><h3>太阳风—地磁统计研究</h3><p>Python · 多源时序对齐 · 多尺度关联与时滞分析</p></div><div><h3>SMILE极光数据分析</h3><p>Python · 图像与地磁数据联合分析 · 统计可视化</p></div></div>
+</section>
+<section class="section" id="explore">
+  <div class="section-top"><div><p class="eyebrow">LEARNING BY BUILDING</p><h2>我的 AI 应用实践</h2></div><p class="section-note">从查资料到整理资讯，<br>用自己的学习需求试验 AI 工具。</p></div>
+  <div class="explore-grid">
+    <article class="explore-card agent-card">
+      <a class="card-visual agent-visual" href="assistant.html" aria-label="查看产品知识助手设计与试用问题">
+        <span class="visual-corner">PRODUCT NOTES　/　试用问题</span>
+        <span class="sample-question">先做异常检测，还是先做数据重建？</span>
+        <span class="rag-path"><span>提问</span><i>→</i><span>检索知识库</span><i>→</i><span>结合资料回答</span></span>
+      </a>
+      <div class="card-body"><span class="small-tag">DIFY · AGENT · RAG</span><h3>个人助手与产品经理知识库</h3>
+        <p>我在开源个人助手的基础上，接入了自己的产品经理知识库，让助手能结合学习资料回答问题。</p>
+        <div class="agent-ctas"><a class="button primary" href="https://udify.app/chat/Nlipw62JL6BFAfRg" target="_blank" rel="noopener noreferrer">打开个人助手 ↗</a><a href="assistant.html">查看设计与试用问题 →</a></div>
+      </div>
+    </article>
+    <article class="explore-card news-card">
+      <a href="news.html" aria-label="查看 AI 新闻推送工作流" class="card-visual news-visual" style="display:block">
+        <div class="news-paper" aria-hidden="true"><span>AI DAILY</span><div class="paper-line"></div><div class="paper-line short"></div><div class="news-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="paper-line"></div><div class="paper-line short"></div></div>
+        <span class="news-badge">搜索资讯 → 提炼要点 → 邮件推送</span>
+      </a>
+      <div class="card-body"><span class="small-tag">COZE · WORKFLOW</span><h3>AI 新闻推送工作流</h3>
+        <p>我用 Coze 串联新闻搜索、日报生成和邮件发送，让分散的 AI 资讯集中到一封邮件里。</p>
+        <div class="agent-ctas"><a class="button primary" href="news.html#preview">查看简报样例 ↓</a><a href="news.html">了解工作流 →</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section" id="behind" aria-labelledby="behind-title">
+  <div class="build-story">
+    <div class="build-intro">
+      <p class="eyebrow">BEHIND THIS SITE</p>
+      <h2 id="behind-title">为什么把简历做成网页？</h2>
+      <p>简历能写下“设计了异常复核流程”。在这里，你可以亲手选中一处尖峰，对比保留原值和重建数据的区别。</p>
+      <p>我设计了页面和操作流程，用 Codex 把想法做成网页，再逐项试用、修改。首页的 3D 星球是我喜欢的视觉细节。</p>
+      <div class="build-tools">Vibe Coding <span>／</span> Codex <span>／</span> GitHub Pages</div>
+    </div>
+    <div class="build-log">
+      <details open>
+        <summary><span>01</span>把一句项目描述变成一次操作</summary>
+        <div>
+          <p>最初只能对照两条波形。后来我把“发现异常”和“是否修改”拆开，让访客用模拟数据逐段复核、撤销决定，再导出自己选的版本。</p>
+          <a href="magtrace.html">试着复核一处尖峰 →</a>
+        </div>
+      </details>
+      <details>
+        <summary><span>02</span>换到手机上，链接却打不开</summary>
+        <div>
+          <p>初版网站显示发布成功，但我在手机上打开时遇到了访问拦截。我把网站迁到 GitHub Pages，再用未登录的浏览器检查照片、PDF 和波形交互。</p>
+          <a href="resume.pdf" download="王天硕_简历.pdf">下载 PDF 简历 ↓</a>
+        </div>
+      </details>
+      <details>
+        <summary><span>03</span>给第一次试用助手的人一个起点</summary>
+        <div>
+          <p>我把地磁项目里的三个选择写成试用问题。自测时，助手把“产品经理知识库”理解成了公司内部资料。我改成直接问“哪个功能应该先做”，并加上检查回答的要点。</p>
+          <a href="assistant.html#try">看看这三个问题 →</a>
+        </div>
+      </details>
+      <div class="build-next"><strong>下一步想验证</strong><p>新访客能否独立完成一次复核，并说清原始数据有没有被改动？</p></div>
+    </div>
+  </div>
+</section>
+<section class="section about-section" id="about"><div class="portrait-wrap"><img src="image1.jpg" alt="王天硕个人照片" loading="lazy"><div class="portrait-name">王天硕 <span>TIANSHUO WANG</span></div></div><div class="about-copy"><p class="eyebrow">A CURIOUS MIND</p><h2>在交叉领域学习，<br>在实践中找到答案。</h2><p>我具有电子信息、深度学习与空间物理交叉研究背景，习惯通过资料调研、数据分析和实验验证理解新问题。希望将这些经验带入AI产品工作，连接技术能力与具体使用场景。</p><div class="education"><div><strong>北京理工大学</strong><span>新一代电子信息技术 · 硕士</span><small>2025.09 — 2028.06</small></div><div><strong>中国地质大学（北京）</strong><span>电子信息工程 · 本科</span><small>2021.09 — 2025.06</small></div></div><div class="skill-cloud"><span>LLM基础</span><span>Prompt工程</span><span>Agent / RAG</span><span>Python / SQL基础</span><span>Visio / XMind / 墨刀</span><span>Codex / Cursor / DeepSeek</span></div></div></section>
+<section class="contact-section" id="contact"><p class="eyebrow">LET’S CONNECT</p><h2>期待下一次，<br><span>一起把想法变成实践。</span></h2><p>AI产品实习 · 每周4–5天 · 可持续6个月以上</p><div class="contact-links"><div class="contact-item"><span class="contact-value">xiuyuants@163.com</span><button id="copy-email" type="button" data-copy="xiuyuants@163.com" data-label="邮箱">复制邮箱</button></div><div class="contact-item"><span class="contact-value">13361385471</span><button id="copy-phone" type="button" data-copy="13361385471" data-label="手机号">复制手机号</button></div></div><p id="copy-status" role="status" aria-live="polite"></p></section>
+</main><footer><span>© <span id="year">2026</span> 王天硕</span><span>持续学习，持续迭代。</span><a href="#home">回到顶部</a></footer>
+<dialog id="project-dialog"><button class="dialog-close" aria-label="关闭项目详情">×</button><div id="dialog-content"></div></dialog>
+</body></html>

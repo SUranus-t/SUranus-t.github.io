@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI 新闻推送工作流 | 王天硕</title>
+  <link rel="stylesheet" href="assistant.css">
+  <link rel="stylesheet" href="news.css">
+  <script src="news.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="identity" href="index.html#explore"><b>W.</b> 王天硕 <span>/ AI 应用实践</span></a>
+    <a href="index.html#explore">← 返回作品集</a>
+  </header>
+  <main>
+    <section class="opening">
+      <div>
+        <p class="overline">COZE　 /　 WORKFLOW</p>
+        <h1>把 AI 动态整理成<br>一封能扫读的日报<span>。</span></h1>
+        <p class="lead">为了少在不同网站间来回切换，我参考 GitHub 开源项目，用 Coze 搭建了 AI 新闻推送工作流。把搜索结果整理成一封邮件，先读要点，再决定哪些值得细看。</p>
+      </div>
+      <div class="diagram" aria-label="工作流概念示意">
+        <div><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="27" height="31" rx="4"/><path d="M12 15h15M12 21h9M12 27h6"/><circle cx="31" cy="29" r="8"/><path d="m37 35 7 7"/></svg>获取资讯</div>
+        <span>→</span>
+        <div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 9h38L29 25v12l-10 5V25Z"/><path d="M15 16h18"/></svg>提取要点</div>
+        <span>→</span>
+        <div><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="10" width="40" height="28" rx="4"/><path d="m6 13 18 14 18-14M6 36l13-13m23 13L29 23"/></svg>邮件推送</div>
+      </div>
+    </section>
+    <section aria-labelledby="preview-title" id="preview">
+      <div class="section-title">
+        <h2 id="preview-title">简报样例</h2>
+        <div class="switch" role="group" aria-label="阅读方式">
+          <button data-mode="brief" aria-pressed="true">看要点</button>
+          <button data-mode="compare" aria-pressed="false">对照素材</button>
+        </div>
+      </div>
+      <p class="description">选一条新闻，看看摘要保留了哪些信息。以下样例根据三份历史公告单独编写，不代表工作流的实际运行结果。</p>
+      <div class="desk">
+        <div id="stories" role="group" aria-label="选择公告"></div>
+        <article aria-live="polite" aria-atomic="true" id="sheet"></article>
+      </div>
+      <p id="copy-status" role="status"></p>
+    </section>
+  </main>
+  <footer><span>王天硕　/　个人应用实践</span><a href="assistant.html">查看个人助手 →</a></footer>
+</body>
+</html>
